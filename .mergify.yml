@@ -1,0 +1,4 @@
+merge_protections:
+  - name: probe
+    success_conditions:
+      - assignee = @quiet-team-32294
